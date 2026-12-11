@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "cc5215efe5d77c2da27e49484b560bff03a51fa5",
+    "author": "Christoph Sax <christoph.sax@gmail.com>",
+    "time": "2026-12-11T07:47:30Z",
+    "files": 3,
+    "merge": false,
+    "message": "Prepare 0.4.3 submission\n"
+  },
+  "repo": "https://github.com/ropensci/tsbox",
+  "pkg": "tsbox",
+  "time": "2026-12-11T08:53:58Z"
+}
